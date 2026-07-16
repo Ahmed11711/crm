@@ -16,14 +16,9 @@ class DatabaseSeeder extends Seeder
     {
         $this->call([
             UserSeeder::class,
-            SettingsSeeder::class,
-            CategoriesSeeder::class,
-            ProductsSeeder::class,
-            ShippingSeeder::class,
-            ReviewsSeeder::class,
-            PagesSeeder::class,
-            PaymentGatewaySeeder::class,
-            CouponSeeder::class
+
         ]);
+        $this->call(ClientSeeder::class);
+    
     }
 }

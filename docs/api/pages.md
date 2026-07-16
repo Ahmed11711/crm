@@ -5,11 +5,11 @@ This documentation is auto-generated for the **pages** table.
 ### 🚀 Endpoints
 | Action | Method | Endpoint | Auth |
 | :--- | :--- | :--- | :--- |
-| List All | `GET` | `/pages` | Bearer |
-| View One | `GET` | `/pages/{id}` | Bearer |
-| Create | `POST` | `/pages` | Bearer |
-| Update | `PUT` | `/pages/{id}` | Bearer |
-| Delete | `DELETE` | `/pages/{id}` | Bearer |
+| List All | `GET` | `/api/v1/pages` | Bearer |
+| View One | `GET` | `/api/v1/pages/{id}` | Bearer |
+| Create | `POST` | `/api/v1/pages` | Bearer |
+| Update | `PUT` | `/api/v1/pages/{id}` | Bearer |
+| Delete | `DELETE` | `/api/v1/pages/{id}` | Bearer |
 
 ### 📋 Database Schema
 | Column | Type | Description |

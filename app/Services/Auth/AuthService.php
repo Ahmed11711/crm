@@ -26,7 +26,7 @@ class AuthService
             ]);
         }
 
-    // Explicitly get the user from the attempt we just made
+        // Explicitly get the user from the attempt we just made
         /** @var User $user */
         $user = JWTAuth::user();
         // If it's still null, you can force it using the token:

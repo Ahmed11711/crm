@@ -19,9 +19,9 @@ use Tymon\JWTAuth\Contracts\JWTSubject;
 class User extends Authenticatable implements JWTSubject
 {
 
-    public array $searchable = ['email', 'name', 'phone'];
-    public array $filterable = ['is_active'];
-    public array $allowedFields = ['id', 'name', 'email', 'phone', 'avatar', 'role', 'is_active', 'email_verified_at', 'created_at', 'updated_at'];
+    public array $searchable = [''];
+    public array $filterable = ['role', 'status', 'social_id'];
+    public array $allowedFields = ['id', 'name', 'email', 'phone', 'avatar', 'role', 'status', 'social_id', 'social_type', 'email_verified_at', 'last_seen_at', 'created_at', 'updated_at'];
 
 
 
@@ -78,4 +78,10 @@ class User extends Authenticatable implements JWTSubject
             'missing_fields'   => array_keys(array_diff_key($fields, $completed)),
         ];
     }
+
+    public function social()
+    {
+        return $this->belongsTo(Social::class, 'social_id');
+    }
+
 }

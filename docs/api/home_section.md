@@ -5,11 +5,11 @@ This documentation is auto-generated for the **home_sections** table.
 ### 🚀 Endpoints
 | Action | Method | Endpoint | Auth |
 | :--- | :--- | :--- | :--- |
-| List All | `GET` | `/home-sections` | Bearer |
-| View One | `GET` | `/home-sections/{id}` | Bearer |
-| Create | `POST` | `/home-sections` | Bearer |
-| Update | `PUT` | `/home-sections/{id}` | Bearer |
-| Delete | `DELETE` | `/home-sections/{id}` | Bearer |
+| List All | `GET` | `/api/v1/home_sections` | Bearer |
+| View One | `GET` | `/api/v1/home_sections/{id}` | Bearer |
+| Create | `POST` | `/api/v1/home_sections` | Bearer |
+| Update | `PUT` | `/api/v1/home_sections/{id}` | Bearer |
+| Delete | `DELETE` | `/api/v1/home_sections/{id}` | Bearer |
 
 ### 📋 Database Schema
 | Column | Type | Description |

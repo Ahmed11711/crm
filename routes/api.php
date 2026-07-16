@@ -19,7 +19,8 @@ use App\Http\Controllers\Auth\ProfileController;
 use App\Http\Middleware\CheckJwtToken;
 use Illuminate\Support\Facades\Route;
 
-
+use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Log;
 
 
 
@@ -78,20 +79,23 @@ Route::group(['prefix' => 'v1/app/auth'], function () {
         ->defaults('context', 'forget_password');
 });
 
-Route::group(['prefix' => 'v1/front'], function () {
-    Route::get('categories', [CategoriesController::class, 'index']);
-    Route::get('categoriesWithProduct', [CategoryProductController::class, 'index']);
-    Route::get('home-sections', [ProductsController::class, 'index']);
-    Route::get('products/{slug}', [ProductsController::class, 'show']);
-    Route::get('payment-getway', [PaymentgetwayController::class, 'index']);
-    Route::get('coupons', [CouponController::class, 'index']);
-    Route::get('governorate', [GovernorateControlle::class, 'index']);
-    Route::middleware(CheckJwtToken::class)->group(function () {
-        Route::post('coupons/apply', [CouponController::class, 'apply']); // <-- الجديد
+Route::post('/whatsapp/webhook', function (Request $request) {
+    Log::info('--- WhatsApp Webhook Received ---');
 
-        Route::post('reviews', [ReviewsApiController::class, 'store']);
-        Route::put('reviews/{review}', [ReviewsApiController::class, 'update']);
-    });
+    Log::info('Payload:', $request->all());
+
+    Log::info('Headers:', $request->headers->all());
+
+    return response()->json(['status' => 'success'], 200);
+});
+Route::get('/whatsapp/webhook', function (Request $request) {
+    Log::info('--- WhatsApp Webhook Received ---');
+
+    Log::info('Payload:', $request->all());
+
+    Log::info('Headers:', $request->headers->all());
+
+    return response()->json(['status' => 'success'], 200);
 });
 
 require __DIR__ . '/admin.php';

@@ -14,6 +14,7 @@ class CouponFactory extends Factory {
             'used_count' => $this->faker->word,
             'expires_at' => $this->faker->word,
             'is_active' => $this->faker->word,
+            'max_uses_per_user' => $this->faker->word,
         ];
     }
 }

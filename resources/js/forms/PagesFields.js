@@ -1,6 +1,6 @@
 /**
  * Auto-generated fields for Pages
- * Generated at: 2026-06-23 22:16:52
+ * Generated at: 2026-07-14 19:10:59
  */
 export const PagesFields = [
   { 
@@ -72,7 +72,7 @@ export const PagesFields = [
     required: 1, 
     placeholder: "Enter Is Active",
     searchable: false,
-    filterable: false,
+    filterable: true,
     sortable: true,
     table_show: true,
     form_show: true,

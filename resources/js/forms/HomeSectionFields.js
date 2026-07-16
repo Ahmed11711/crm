@@ -1,6 +1,6 @@
 /**
  * Auto-generated fields for HomeSection
- * Generated at: 2026-06-12 18:14:45
+ * Generated at: 2026-07-14 19:10:40
  */
 export const HomeSectionFields = [
   { 
@@ -72,7 +72,7 @@ export const HomeSectionFields = [
     required: 1, 
     placeholder: "Enter Is Active",
     searchable: false,
-    filterable: false,
+    filterable: true,
     sortable: true,
     table_show: true,
     form_show: true,

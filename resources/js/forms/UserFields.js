@@ -1,6 +1,6 @@
 /**
  * Auto-generated fields for User
- * Generated at: 2026-06-09 22:24:52
+ * Generated at: 2026-07-15 08:47:08
  */
 export const UserFields = [
   { 
@@ -64,34 +64,34 @@ export const UserFields = [
     options: null
   },
   { 
-    key: "role", 
-    label: "Role", 
+    key: "avatar", 
+    label: "Avatar", 
     type: "text", 
     cell_type: "text",
     display_field: null,
-    required: 1, 
-    placeholder: "Enter Role",
+    required: 0, 
+    placeholder: "Enter Avatar",
     searchable: false,
-    filterable: true,
+    filterable: false,
     sortable: true,
     table_show: true,
     form_show: true,
     options: null
   },
   { 
-    key: "is_active", 
-    label: "Is Active", 
-    type: "checkbox", 
+    key: "role", 
+    label: "Role", 
+    type: "select", 
     cell_type: "badge",
     display_field: null,
     required: 1, 
-    placeholder: "Enter Is Active",
+    placeholder: "Enter Role",
     searchable: false,
-    filterable: true,
+    filterable: false,
     sortable: true,
     table_show: true,
     form_show: true,
-    options: [{ label: 'Active', value: 1, color: 'success' }, { label: 'Inactive', value: 0, color: 'danger' }]
+    options: [{ label: "Admin", value: 'ADMIN' }, { label: "Sales", value: 'SALES' }]
   },
   { 
     key: "email_verified_at", 

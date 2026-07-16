@@ -8,13 +8,16 @@ class UserFactory extends Factory {
         return [
             'name' => $this->faker->word,
             'email' => $this->faker->unique()->safeEmail,
-            'password' => bcrypt('password'),
             'phone' => $this->faker->word,
+            'password' => bcrypt('password'),
             'avatar' => $this->faker->word,
             'role' => $this->faker->word,
-            'is_active' => $this->faker->word,
+            'status' => $this->faker->word,
+            'social_id' => 1,
+            'social_type' => $this->faker->word,
             'email_verified_at' => $this->faker->unique()->safeEmail,
             'remember_token' => $this->faker->word,
+            'last_seen_at' => $this->faker->word,
         ];
     }
 }

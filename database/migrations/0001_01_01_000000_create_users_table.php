@@ -17,12 +17,18 @@ return new class extends Migration
             // Personal Info
             $table->string('name');
             $table->string('email')->unique();
-            $table->string('password');
-            $table->string('phone')->nullable();
+            $table->string('phone')->unique()->nullable();
+            $table->string('password')->nullable(); // nullable عشان يدعم Social Login
             $table->string('avatar')->nullable();
 
-            $table->string('role')->default('customer');
-            $table->boolean('is_active')->default(true);
+            // Role & Status (مطابق للـ enums في التوثيق)
+            $table->enum('role', ['ADMIN', 'SALES'])->default('SALES');
+            $table->enum('status', ['ACTIVE', 'INACTIVE'])->default('ACTIVE');
+
+            // Social Login (مستخدمة في AuthService::handleSocialLogin)
+            $table->string('social_id')->nullable();
+            $table->string('social_type')->nullable();
+            $table->index(['social_id', 'social_type']);
 
             // Auth
             $table->timestamp('email_verified_at')->nullable();

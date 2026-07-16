@@ -1,6 +1,6 @@
 /**
  * Auto-generated fields for Coupon
- * Generated at: 2026-06-27 20:29:39
+ * Generated at: 2026-07-14 19:10:06
  */
 export const CouponFields = [
   { 
@@ -137,6 +137,21 @@ export const CouponFields = [
     table_show: true,
     form_show: true,
     options: [{ label: 'Active', value: 1, color: 'success' }, { label: 'Inactive', value: 0, color: 'danger' }]
+  },
+  { 
+    key: "max_uses_per_user", 
+    label: "Max Uses Per User", 
+    type: "text", 
+    cell_type: "text",
+    display_field: null,
+    required: 0, 
+    placeholder: "Enter Max Uses Per User",
+    searchable: false,
+    filterable: false,
+    sortable: true,
+    table_show: true,
+    form_show: true,
+    options: null
   },
   { 
     key: "created_at", 
